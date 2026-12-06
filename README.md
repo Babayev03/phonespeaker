@@ -31,7 +31,7 @@ and plays it through its speaker. usbmux carries the connection over USB without
 ## Status
 
 - iPhone receiver: ✅ tested on iPhone 14 Pro (iOS 27) over USB. Also tested in the simulator.
-- Windows sender: coming soon. It will capture PC audio with WASAPI loopback and send it through Apple's usbmux service. It is not included in this repo yet.
+- Windows sender: [`windows/`](windows/). Captures PC audio with WASAPI loopback and sends it through Apple's usbmux service. Tested on Windows 11 over USB.
 - macOS test tone sender: [`tools/usb_test_sender.py`](tools/usb_test_sender.py). Sends tones so you can check the USB connection.
 
 The protocol below has everything you need to write your own sender.
@@ -137,6 +137,7 @@ Config/
   Local.xcconfig.example         Signing template
   Local.xcconfig                 Your signing values (ignored by Git)
 docs/icon.png                    README icon
+windows/                         Windows sender (PhoneSpeaker.exe source, build.cmd)
 tools/
   usb_test_sender.py             macOS USB test tone sender
   make_icon.swift                1024px icon generator
