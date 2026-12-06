@@ -85,7 +85,7 @@ If several iPhones are connected, pass a UDID as the second argument:
 python3 tools/usb_test_sender.py 10 YOUR_IPHONE_UDID
 ```
 
-This is a test tone sender. PC audio capture will be part of the Windows sender.
+This is a test tone sender. For real PC audio, use the [Windows sender](windows/).
 
 ## Protocol: write your own sender
 
